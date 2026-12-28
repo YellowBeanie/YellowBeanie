@@ -1,50 +1,52 @@
-<a href="https://blog.olig-homelab-2025.win/">
+<a href="https://blog.olig-homelab-2025.win/en/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://github.com/YellowBeanie/YellowBeanie/raw/main/assets/banner-fr-dark-still.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/YellowBeanie/YellowBeanie/raw/main/assets/banner-fr-light-still.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/YellowBeanie/YellowBeanie/raw/main/assets/banner-fr-dark.webp">
-    <img src="https://github.com/YellowBeanie/YellowBeanie/raw/main/assets/banner-fr-light.webp" alt="Six Pi : un cluster Kubernetes à la maison, expliqué panne par panne. À droite, le rack en 3D avec ses six Raspberry Pi." width="100%">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://github.com/YellowBeanie/YellowBeanie/raw/main/assets/banner-en-dark-still.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/YellowBeanie/YellowBeanie/raw/main/assets/banner-en-light-still.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/YellowBeanie/YellowBeanie/raw/main/assets/banner-en-dark.webp">
+    <img src="https://github.com/YellowBeanie/YellowBeanie/raw/main/assets/banner-en-light.webp" alt="Six Pi: a Kubernetes cluster at home, explained one failure at a time. On the right, the 3D rack with its six Raspberry Pis." width="100%">
   </picture>
 </a>
 
-[English version](README.en.md)
+[Version française](README.fr.md)
 
-Je fais tourner un cluster Kubernetes sur six Raspberry Pi, dans un rack à la maison. J'y héberge mes services, je le pilote depuis Git, et je raconte sur [Six Pi](https://blog.olig-homelab-2025.win/) ce qui tombe en panne et comment je le répare.
+I run a Kubernetes cluster on six Raspberry Pis, in a rack at home. It hosts my services, I manage it from Git, and on [Six Pi](https://blog.olig-homelab-2025.win/en/) I write about what breaks and how I fix it.
 
-## Projets publics
+Working on similar things, or just curious? [Let's connect on LinkedIn](https://www.linkedin.com/in/olivergreub/).
+
+## Public projects
 
 ### [marketbot](https://github.com/YellowBeanie/marketbot)
 
-Un bot Telegram qui résume les marchés, la macroéconomie et la géopolitique. Python calcule tous les chiffres, puis un modèle de langage rédige le texte autour. Si le modèle invente un seul nombre, le texte est rejeté. Projet pédagogique, sans conseil financier.
+A Telegram bot that sums up markets, macroeconomics and geopolitics. Python computes every figure, then a language model writes the text around them. If the model invents a single number, the text is rejected. An educational project, not financial advice.
 
-Python, bibliothèque standard uniquement. Licence AGPL-3.0.
+Python, standard library only. AGPL-3.0 licence.
 
 ### [Cadence](https://github.com/YellowBeanie/cadence-gc-betterUI)
 
-Une application auto-hébergée pour suivre son entraînement à partir de ses données Garmin Connect. Une donnée absente reste absente : elle ne devient jamais un zéro. L'analyse par IA décrit les séances, elle n'en prescrit pas.
+A self-hosted app for following your training from your own Garmin Connect data. Missing data stays missing: it never turns into a zero. The AI analysis describes workouts and never prescribes them. The interface is in French.
 
-Next.js, SQLite et Docker. Licence AGPL-3.0.
+Next.js, SQLite and Docker. AGPL-3.0 licence.
 
-### Contributions à [Shadowbroker](https://github.com/BigBodyCobain/Shadowbroker)
+### Contributions to [Shadowbroker](https://github.com/BigBodyCobain/Shadowbroker)
 
-Deux corrections intégrées au projet, sur des données modifiées par un fil d'exécution pendant qu'un autre les lisait : [#388](https://github.com/BigBodyCobain/Shadowbroker/pull/388) et [#389](https://github.com/BigBodyCobain/Shadowbroker/pull/389).
+Two fixes merged into the project, for data that one thread modified while another was reading it: [#388](https://github.com/BigBodyCobain/Shadowbroker/pull/388) and [#389](https://github.com/BigBodyCobain/Shadowbroker/pull/389).
 
-## Le homelab
+## The homelab
 
 | | |
 |---|---|
-| **Machines** | Six Raspberry Pi : trois pour le plan de contrôle, trois pour les services |
-| **Cluster** | k3s, avec Traefik pour le routage et Longhorn pour le stockage répliqué |
-| **Déploiement** | ArgoCD, à partir de dépôts Gitea hébergés sur place |
-| **Accès** | Cloudflare Tunnel, sans port ouvert sur la box |
-| **Supervision** | VictoriaMetrics, VictoriaLogs et Grafana |
+| **Machines** | Six Raspberry Pis: three for the control plane, three for the services |
+| **Cluster** | k3s, with Traefik for routing and Longhorn for replicated storage |
+| **Deployment** | ArgoCD, from Gitea repositories hosted at home |
+| **Access** | Cloudflare Tunnel, with no port open on the router |
+| **Monitoring** | VictoriaMetrics, VictoriaLogs and Grafana |
 
-## À lire sur le blog
+## From the blog
 
-- [La copie de secours était figée depuis cinq jours, et personne ne le savait](https://blog.olig-homelab-2025.win/articles/mirror-divergence/)
-- [Le connecteur fantôme : une page sur deux en erreur](https://blog.olig-homelab-2025.win/articles/phantom-connector/)
-- [12 Go de mémoire pour un programme qui ne fait presque rien](https://blog.olig-homelab-2025.win/articles/longhorn-im-bloat/)
-- [Trier 26 000 mails avec une IA qui n'a pas le droit de décider](https://blog.olig-homelab-2025.win/articles/agent-tri-gmail-langgraph/)
-- [Éteindre et rallumer un cluster entier pour déménager le rack](https://blog.olig-homelab-2025.win/articles/extinction-relance-cluster-gitops/)
+- [The Backup Copy Had Been Frozen for Five Days, and Nobody Knew](https://blog.olig-homelab-2025.win/articles/en/mirror-divergence/)
+- [The Phantom Connector: Every Other Page in Error](https://blog.olig-homelab-2025.win/articles/en/phantom-connector/)
+- [12 GB of Memory for a Program That Does Almost Nothing](https://blog.olig-homelab-2025.win/articles/en/longhorn-im-bloat/)
+- [Sorting 26,000 Emails With an AI That Is Not Allowed to Decide](https://blog.olig-homelab-2025.win/articles/en/agent-tri-gmail-langgraph/)
+- [Switching a Whole Cluster Off and On Again to Move the Rack](https://blog.olig-homelab-2025.win/articles/en/extinction-relance-cluster-gitops/)
 
-[Tous les articles](https://blog.olig-homelab-2025.win/#articles)
+[All articles](https://blog.olig-homelab-2025.win/en/#articles)
