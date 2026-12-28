@@ -1,9 +1,9 @@
 <a href="https://blog.olig-homelab-2025.win/en/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-en-dark-still.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-en-light-still.png">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.webp">
-    <img src="assets/banner-en-light.webp" alt="Six Pi: a Kubernetes cluster at home, explained one failure at a time. On the right, the 3D rack with its six Raspberry Pis." width="100%">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://github.com/YellowBeanie/YellowBeanie/raw/main/assets/banner-en-dark-still.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/YellowBeanie/YellowBeanie/raw/main/assets/banner-en-light-still.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/YellowBeanie/YellowBeanie/raw/main/assets/banner-en-dark.webp">
+    <img src="https://github.com/YellowBeanie/YellowBeanie/raw/main/assets/banner-en-light.webp" alt="Six Pi: a Kubernetes cluster at home, explained one failure at a time. On the right, the 3D rack with its six Raspberry Pis." width="100%">
   </picture>
 </a>
 
